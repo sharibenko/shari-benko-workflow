@@ -168,3 +168,39 @@ handler and offline tests, pushing the branch and opening a PR. Updated the
 methodology's review status while keeping activation setup and runtime evidence
 pending. No hook configuration was installed or enabled; SBW-5 remains a
 feasibility investigation.
+
+Prepared [Synthetic Capture Setup](Synthetic%20Capture%20Setup.md) on
+`codex/synthetic-capture-setup` after synchronizing main to merged PR #10.
+Selected concrete private workspace/interpreter paths, pinned the merged handler
+hash, drafted project-scoped definitions and rollback, and refreshed official
+hook documentation. The synthetic chat ID remains explicitly pending creation of
+a fresh chat. No private folders, chat or hook configuration were created, trusted
+or enabled. The packet awaits review; runtime coverage remains unverified.
+
+Following Shari's direction to proceed with a smaller pilot, created a fresh
+synthetic-only local chat and prepared private folders plus an inactive three-event
+configuration outside Git/OneDrive. Corrected the frozen-handler layout so its
+boundary check permits the separate receipt directory. The exact Windows command
+passed an offline synthetic preflight: exact bytes retained, wrong session rejected,
+one explicitly offline receipt and 143 ms observed elapsed time. Updated the setup
+packet with actual paths, identities, hashes, usage checkpoints and review/rollback
+steps. No live hooks were installed or trusted. Effective runtime, privacy checks,
+activation review and live delivery remain pending; no production data was captured.
+
+## December 21, 2026: synthetic CLI capture checkpoint
+
+Following desktop capture failures, added a minimal private launch-marker wrapper
+and offline success/rejection coverage. Installed a reviewed Windows-only
+PowerShell invocation override in the private project configuration; the original
+recorder remains unchanged. CLI tests verified prompt/completion, a controlled
+prompt/interruption pair and one mid-turn steering input. Both steering inputs
+were retained separately under the same turn ID. Reconciled sixteen markers and
+nine receipts (one offline); integrity checks passed for the inspected live data.
+
+An earlier interruption during preparation produced an Interrupt receipt without
+a prompt receipt and remains an unresolved gap. Desktop, multiline/Unicode,
+compaction and broader recovery coverage remain unverified. Documented the
+chronological findings in the setup packet and clarified its current status.
+Raw receipts, markers and active hook configuration remain outside Git. Shari
+authorized committing this checkpoint and opening a draft PR before the next
+test; SBW-5 remains In Progress and merge is not authorized by this checkpoint.

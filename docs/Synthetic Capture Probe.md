@@ -118,6 +118,11 @@ through a PR; nothing has been enabled.
 
 ## Part 2: Technical reference for implementation review
 
+Related: [Synthetic Capture Setup](Synthetic%20Capture%20Setup.md) specifies the
+local setup history, reviewed configuration, rollback and observed pilot results.
+The methodology approval above preceded activation; the setup checkpoint records
+subsequent live CLI tests and their remaining coverage gaps.
+
 ### Receipt format and persistence
 
 The handler is `scripts/capture-probe.mjs`. It reads one JSON object from stdin
